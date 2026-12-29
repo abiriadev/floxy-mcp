@@ -1,0 +1,11 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "floxy-mcp",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-12-01",
+	"observability": {
+		"enabled": true
+	}
+	// Secrets (not stored here): FLOXY_API_KEY, MCP_AUTH_TOKEN.
+	// Set them with `wrangler secret put <NAME>`; use `.dev.vars` for local dev.
+}

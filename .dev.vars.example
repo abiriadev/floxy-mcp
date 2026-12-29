@@ -1,0 +1,8 @@
+# Copy to `.dev.vars` (gitignored) for `wrangler dev`.
+# In production, set both with `wrangler secret put <NAME>`.
+
+# Floxy API key: https://panel.floxy.io -> API
+FLOXY_API_KEY=
+
+# Bearer token MCP clients must send. Generate one with: openssl rand -hex 32
+MCP_AUTH_TOKEN=
